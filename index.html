@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>EcoShop - Mockup Visual</title>
+    <style>
+      body{font-family:Segoe UI, Roboto, Arial, sans-serif;background:#f4fbf6;color:#0b1220;margin:0;padding:1rem}
+      header{display:flex;align-items:center;justify-content:space-between}
+      h1{color:#2d8a4a;margin:0}
+      p.lead{margin:.25rem 0 1rem;color:#374151}
+      .container{display:flex;gap:1rem;flex-wrap:wrap}
+      .products{display:flex;gap:1rem;flex-wrap:wrap}
+      .product{background:#fff;padding:.6rem;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06);width:200px}
+      .product img{width:100%;height:110px;object-fit:cover;border-radius:4px}
+      .product h3{margin:.25rem 0;font-size:1rem}
+      .price{font-weight:600;color:#065f46}
+      .btn{background:#2d8a4a;color:#fff;border:0;padding:.4rem .6rem;border-radius:6px;cursor:not-allowed;opacity:.9}
+      .cart{min-width:260px;background:#fff;padding:.8rem;border-radius:6px}
+      .cart h2{margin:.25rem 0}
+      .cart ul{list-style:none;padding:0;margin:0}
+      .cart li{display:flex;justify-content:space-between;padding:.4rem 0;border-bottom:1px dashed #e6eef0}
+      footer{margin-top:1rem;color:#6b7280}
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>EcoShop</h1>
+        <p class="lead">Mockup visual. Ideal para entregar como demostración estática.</p>
+      </div>
+      <div aria-hidden="true">Carrito (visual)</div>
+    </header>
+
+    <section class="container">
+      <div class="products" aria-label="Productos">
+        <article class="product">
+          <img src="https://via.placeholder.com/300x200?text=Jab%C3%B3n" alt="Jabón natural">
+          <h3>Jabón natural</h3>
+          <div class="price">$4.50</div>
+          <button class="btn" disabled>Añadir</button>
+        </article>
+
+        <article class="product">
+          <img src="https://via.placeholder.com/300x200?text=Cepillo" alt="Cepillo de bambú">
+          <h3>Cepillo de bambú</h3>
+          <div class="price">$6.75</div>
+          <button class="btn" disabled>Añadir</button>
+        </article>
+
+        <article class="product">
+          <img src="https://via.placeholder.com/300x200?text=Bolsas" alt="Bolsa reutilizable">
+          <h3>Bolsa reutilizable</h3>
+          <div class="price">$3.20</div>
+          <button class="btn" disabled>Añadir</button>
+        </article>
+      </div>
+
+      <aside class="cart" aria-label="Carrito (visual)">
+        <h2>Carrito (ejemplo)</h2>
+        <ul>
+          <li>Jabón natural x1 <span>$4.50</span></li>
+          <li>Cepillo de bambú x1 <span>$6.75</span></li>
+        </ul>
+        <div style="margin-top:.5rem;font-weight:600">Total: $11.25</div>
+      </aside>
+    </section>
+
+    <footer>
+      Proyecto para tarea básica — entrega visual sin funciones.
+    </footer>
+  </body>
+</html>

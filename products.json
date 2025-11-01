@@ -1,0 +1,6 @@
+[
+  {"id":1,"name":"Jabón natural de oliva","price":4.5,"image":"https://via.placeholder.com/300x200?text=Jabon","eco":true},
+  {"id":2,"name":"Cepillo de bambú","price":6.75,"image":"https://via.placeholder.com/300x200?text=Cepillo","eco":true},
+  {"id":3,"name":"Bolsa reutilizable","price":3.2,"image":"https://via.placeholder.com/300x200?text=Bolsas","eco":true},
+  {"id":4,"name":"Botella de acero inoxidable","price":12.99,"image":"https://via.placeholder.com/300x200?text=Botella","eco":true}
+]
